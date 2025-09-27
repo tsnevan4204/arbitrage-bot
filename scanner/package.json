@@ -1,0 +1,27 @@
+{
+  "name": "scanner",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx main.ts",
+    "scan": "tsx scanner-main.ts",
+    "scan:once": "tsx scanner-main.ts --once",
+    "scan:enhanced": "node enhanced-scanner.js",
+    "scan:enhanced:once": "node enhanced-scanner.js --once",
+    "scan:api": "node api-scanner.js",
+    "dashboard": "cd ../dashboard && npm start",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "@aptos-labs/ts-sdk": "^4.0.0",
+    "@noble/hashes": "^2.0.0",
+    "dotenv": "^17.2.2",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.4.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}
